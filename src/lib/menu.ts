@@ -49,8 +49,8 @@ export const MENU: Category[] = [
     imageShape: "rect",
     items: [
       sate("pork-sate", "Pork Sate", 60_000, 110_000),
-      sate("sate-taichan", "Sate Taichan", 75_000, 140_000),
-      sate("sate-samcan", "Sate Samcan", 75_000, 140_000),
+      sate("sate-taichan", "Sate Taichan", 78_000, 146_000),
+      sate("sate-samcan", "Sate Samcan", 78_000, 146_000),
     ],
   },
   {
@@ -81,7 +81,8 @@ export const MENU: Category[] = [
     imageShape: "round",
     items: [
       single("coffee-jelly-latte", "Coffee Jelly Latte", 25_000),
-      single("cranberry-americano", "Cranberry Americano", 25_000),
+      single("cranberry-americano", "Cranberry Americano", 27_000),
+      single("coffee-bundle", "Bundle (one of each)", 50_000),
     ],
   },
 ];
