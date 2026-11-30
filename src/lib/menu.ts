@@ -45,7 +45,7 @@ export const MENU: Category[] = [
   {
     id: "sate",
     name: "Sate",
-    image: "/menu/sate.jpg",
+    image: "/menu/sate-hd.jpg",
     imageShape: "rect",
     items: [
       sate("pork-sate", "Pork Sate", 60_000, 110_000),
@@ -56,7 +56,7 @@ export const MENU: Category[] = [
   {
     id: "rice-bowl",
     name: "Rice bowl",
-    image: "/menu/bowl-sate.jpg",
+    image: "/menu/bowl-sate-hd.jpg",
     imageShape: "rect",
     items: [
       single("sate-and-samcan", "Sate and Samcan", 65_000),
