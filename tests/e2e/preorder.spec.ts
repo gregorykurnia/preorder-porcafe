@@ -32,7 +32,8 @@ test("customer places an order, and typing survives a validation error", async (
   await page.getByRole("radio", { name: "10:00–11:00" }).click();
   await page.getByRole("button", { name: "Place order · Rp145.000" }).click();
 
-  await expect(page.getByRole("heading", { name: "Thank you, Ayu Test!" })).toBeVisible();
+  // The first save sets up the fresh test database, which can take over 5 s on a busy machine.
+  await expect(page.getByRole("heading", { name: "Thank you, Ayu Test!" })).toBeVisible({ timeout: 20_000 });
   await expect(page.getByText("PC-001").first()).toBeVisible();
   await expect(page.getByText("Pickup Fri 4 Dec, 10:00–11:00")).toBeVisible();
   await expect(page.getByText("Waiting for payment")).toBeVisible();
